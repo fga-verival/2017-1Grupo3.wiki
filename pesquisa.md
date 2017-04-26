@@ -51,14 +51,14 @@
 
 ## 5. Questões de pesquisa
 ### 5.1 Questões Gerais
-<p align="justify">**Q1:** O processo utilizado satisfez a abstração de requisitos que o SAFe utiliza?</p>
+<p align="justify"><b>Q1:</b> O processo utilizado satisfez a abstração de requisitos que o SAFe utiliza?</p>
 
 ### 5.2 Questões Específicas
 
-<p align="justify">**Q1P1:** Os artefatos produzidos estão de acordo com o SAFe?</p>
-<p align="justify">**Q1P2:** Os papéis definidos no processo estão de acordo com o SAFe?</p>
-<p align="justify">**Q1P3:** As atividades estão definidas corretamente nos diferentes níveis de abstração?</p>
-<p align="justify">**Q1P4:** A aplicação da técnica de inspeção gerou resultados que atestam a qualidade do processo?</p>
+<p align="justify"><b>Q1P1:</b> Os artefatos produzidos estão de acordo com o SAFe?</p>
+<p align="justify"><b>Q1P2:</b> Os papéis definidos no processo estão de acordo com o SAFe?</p>
+<p align="justify"><b>Q1P3:</b> As atividades estão definidas corretamente nos diferentes níveis de abstração?</p>
+<p align="justify"><b>Q1P4:</b> A aplicação da técnica de inspeção gerou resultados que atestam a qualidade do processo?</p>
 
 
 ## 6. Referencial teórico
