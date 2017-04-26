@@ -67,13 +67,13 @@
 
 <p align="justify">PICO representa um acrônimo para Paciente, Intervenção, Comparação e “Outcomes” (desfecho). Esses quatro componentes são os elementos fundamentais da questão de pesquisa e da construção da pergunta para a busca bibliográfica de evidências. A estratégia PICO pode ser utilizada para construir questões de pesquisa de naturezas diversas, oriundas da clínica, do gerenciamento de recursos humanos e materiais, da busca de instrumentos para avaliação de sintomas entre outras. Pergunta de pesquisa adequada (bem construída) possibilita a definição correta de que informações (evidências) são necessárias para a resolução da questão clínica de pesquisa, maximiza a recuperação de evidências nas bases de dados, foca o escopo da pesquisa e evita a realização de buscas desnecessárias.</p>
 
-*População: Define a população, contexto e/ou situação problema
+<b>População: Define a população, contexto e/ou situação problema</b>
   P: (“Scaled Agile Framework”)
-*Intervenção: Define o método de Intervenção da pesquisa
+<b>Intervenção: Define o método de Intervenção da pesquisa</b>
   I: (inspection)
-*Comparação: Se necessário, inferir uma comparação
+<b>Comparação: Se necessário, inferir uma comparação</b>
   C: Não Utilizado
-*Outcome: Definir o resultado que se deseja ou desejável
+<b>Outcome: Definir o resultado que se deseja ou desejável</b>
   O: (verification <or> validation)
 **String de Busca: (“Scaled Agile Framework”) <and> (inspection) <and> (verification <or> validation)**
 
