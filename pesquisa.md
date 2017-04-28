@@ -75,7 +75,9 @@
   C: Não Utilizado
 * **Outcome:** Definir o resultado que se deseja ou desejável<br />
   O: (verification <or> validation <or> checklist)<br />
-**String de Busca: (“Scaled Agile Framework”) <and> (inspection) <and> (verification <or> validation <or> checklist)**
+**String de Busca: (“Scaled Agile Framework”) and (inspection) and (verification or validation or checklist)**
+
+obs.: markdown não aceita tags de and e or com < e >, será necessŕio coloca-los nos locais apropriados caso seja feita a busca.
 
 
 ## 7. Proposta de solução
