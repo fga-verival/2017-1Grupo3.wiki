@@ -74,8 +74,8 @@
 * **Comparação:** Se necessário, inferir uma comparação<br />
   C: Não Utilizado
 * **Outcome:** Definir o resultado que se deseja ou desejável<br />
-  O: (verification <or> validation)<br />
-**String de Busca: (“Scaled Agile Framework”) <and> (inspection) <and> (verification <or> validation)**
+  O: (verification <or> validation <or> checklist)<br />
+**String de Busca: (“Scaled Agile Framework”) <and> (inspection) <and> (verification <or> validation <or> checklist)**
 
 
 ## 7. Proposta de solução
