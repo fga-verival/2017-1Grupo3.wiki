@@ -6,6 +6,7 @@
 |---|:---:|---|
 |Gesiel dos Santos Freitas|gesiel.was.f@gmail.com|[@GesielFreitas](https://github.com/GesielFreitas)|  
 |Eduardo Gomes|eduardoqgomes@gmail.com|[@eduqg](https://github.com/eduqg)|
+|Kássia Catarine|kassia_catarine.15@hotmail.com|[@kassiacatarine](https://github.com/kassiacatarine)
 
 
 
