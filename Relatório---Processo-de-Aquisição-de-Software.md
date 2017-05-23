@@ -1,0 +1,1 @@
+[Relatório - Processo de Aquisição de Software](https://github.com/fga-verival/2017-1Grupo3/blob/master/cruzada-c-inspe%C3%A7%C3%B5es/RELAT%C3%93RIO%20-%20PROCESSO%20DE%20AQUISI%C3%87%C3%83O%20DE%20SOFTWARE%2022-05-2017.pdf)
