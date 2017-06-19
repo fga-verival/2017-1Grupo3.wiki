@@ -48,7 +48,7 @@
  
 * <p><i><b>UC01 - Manter Pokémon</b></i></p>
  
-* <p>A.  Descrição</p>
+<p><b>A.  Descrição</b></p>
 
 <p align="justify">O Caso de Uso Manter Pokémon tem como finalidade descrever funcionalidade relacionadas aos Pokemons do Pokémon Rainbow. Nesse caso de uso será possível criar, atualizar, excluir, mostrar, curar e calcular experiência do Pokémon.</p>
  
@@ -79,28 +79,28 @@ O jogador clica em “Show”
 O sistema mostra informações do Pokémon
 O sistema mostra opções do pokémon [F3][F4][F5]
  
-    [F3] Excluir Pokémon
+[F3] Excluir Pokémon
 O jogador seleciona de “Destroy” de um Pokémon
 O jogador confirma a exclusão [F6]
 O sistema informa que foi excluída o Pokémon
  
-    [F4] Editar Pokémon
+[F4] Editar Pokémon
 O jogador clica em “Edit” do Pokémon
 O jogador edita o nome do Pokémon
 O jogador salva as alterações
 O sistema informa que o pokémon foi atualizado com sucesso
  
-    [F5] Curar Pokémon
+[F5] Curar Pokémon
 O jogador seleciona a opção “Heal” em um Pokémon
 O sistema restaura o valor padrão da vida do pokémon
 O sistema informa que o Pokémon foi curado
  
-    [F6] Cancelar Exclusão do Pokémon
+[F6] Cancelar Exclusão do Pokémon
 O jogador cancela a exclusão do Pokémon
 O sistema retorna ao passo [F2]
  
  
-    [F7]Calcular Experiência após a Batalha
+[F7]Calcular Experiência após a Batalha
 Após a batalha finalizada o cálculo de experiência para o pokémon ganhador é ativado
 O sistema verifica qual pokémon que ganhou
 O sistema verifica o level do pokémon que perdeu
@@ -108,15 +108,15 @@ O sistema calcula um ranger entre os numero 20 e 150
 O sistema multiplica esse ranger pelo level do pokémon que perdeu
 O sistema adiciona esse valor a experiência do pokémon ganhador
  
-    D.3. Fluxos de Exceção
-    [FE1]  Campos Obrigatórios na Criação de Pokémon
-Em F1
+D.3. Fluxos de Exceção
+[FE1]  Campos Obrigatórios na Criação de Pokémon Em F1
+
 O sistema verifica que os campos Nome ou Pokédex não estão preenchidos
 O sistema informa que um dos campos não foi preenchido
 O caso de uso retorna para F1
  
-    [FE2] Campos Obrigatórios na Edição de Pokémon
-Em F4
+[FE2] Campos Obrigatórios na Edição de Pokémon Em F4
+
 O sistema verifica que os campos que não estão preenchidos
 O sistema informa que um ou mais campos não foram preenchidos
 O caso de uso retorna para F4
@@ -135,14 +135,11 @@ O jogador deve inserir valores válidos em campos de cadastro ou edição de Pok
 
 
 ## 3. Regras de Negócio
+
 | Fluxo      | nome do Campo | tipo de Dado | Regras do Campo|| Obrigatorio  |
 |------------|---------------|--------------|----------------|---------------|
-| [FE1][FE2] | Nome    | IAlfanuméricos |  
-O campo deve aceitar qualquer tipo de caractere menos a declaração de somente caracteres em branco.
- | X |
-| [FE1] | Pokédex |  Menu Dropdown|  
-O campo deve mostrar no menu todos os cadastros realizados no Módulo Pokédex.
-   | X |
+| [FE1][FE2] | Nome    | IAlfanuméricos | O campo deve aceitar qualquer tipo de caractere menos a declaração de somente caracteres em branco.| X |
+| [FE1] | Pokédex |  Menu Dropdown| O campo deve mostrar no menu todos os cadastros realizados no Módulo Pokédex.| X |
 ## 4.  Estratégia de Teste
 ### 4.1  Níveis de teste
 #### 4.1.1 Teste De Unidade
