@@ -171,7 +171,7 @@ Sobre os casos de teste, elaboraremos os casos não somente para demonstrar  que
  
 | ID                                            | CT001UC01                                                                                                                                                        |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | Criar Pokémon com todos os campos preenchidos. |
+| Descrição                                     | Criar Pokémon com todos os campos preenchidos.                                                                                     |
 | Objetivo                                      | Esse caso de teste tem por objetivo testar se o software cria um Pokémon Rainbow.                                                                         | 
 | Requisito                                     |UC01                                            |
 | Foco de Qualidade                             | Funcionalidade                                 |
