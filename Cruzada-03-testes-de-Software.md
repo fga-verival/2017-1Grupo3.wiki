@@ -186,3 +186,80 @@ Sobre os casos de teste, elaboraremos os casos não somente para demonstrar  que
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                            |
 
 
+| ID                                            |  CT002UC01.
+                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | Criar Pokémon sem nenhuma Pokédex cadastrada.
+ preenchidos.                                                                                    |
+| Objetivo                                      |  Esse caso de teste tem por objetivo testar se o software cria Criar Pokémon sem nenhuma Pokédex cadastrada.
+                                                                         | 
+| Requisito                                     | UC01.
+                                            |
+| Foco de Qualidade                             | Funcionalidade                                 |
+| Nível                                         | Teste Funcional                                |
+| Técnica                                       | Caixa Preta - Teste Automatizado               |
+| Ambiente                                      | Ambiente de Testes                             |
+| Papéis Responsáveis                           | Testador                                       |
+| Pré-Condições                                 | Nenhuma pokedex cadastrada    |
+| Pós-Condições                                 | <p>Sistema não cadastrada um novo pokémon.</p>
+<p>Sistema apresenta mensagem de erro, informando que é necessário cadastrar pelo menos uma pokédex</p>
+                                                                                                 |
+| Status                                        | Não Realizado                                  |
+| Descrição do Defeito ou Falha                 |                                                |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                            |
+
+
+| ID                                            | CT003UC01                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | Criar Pokémon sem preencher o campo Nome.      |
+| Objetivo                                      | Esse caso de teste tem por objetivo testar se o software cria um Pokémon sem preencher o campo nome.                                                      | 
+| Requisito                                     |UC01                                            |
+| Foco de Qualidade                             | Funcionalidade                                 |
+| Nível                                         | Teste Funcional                                |
+| Técnica                                       | Caixa Preta - Teste Automatizado               |
+| Ambiente                                      | Ambiente de Testes                             |
+| Papéis Responsáveis                           | Testador                                       |
+| Pré-Condições                                 | Ao menos uma pokédex deve estar cadastrada.    |
+| Pós-Condições                                 | <p>Novo pokémon não é criado.</p>
+<p>Sistema apresenta mensagem de erro, informando que o campo nome não pode ser deixado em branco.</p>
+                                               |
+| Status                                        | Não Realizado                                  |
+| Descrição do Defeito ou Falha                 |                                                |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                            |
+
+
+| ID                                            | CT004UC01                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | Criar Pokémon sem selecionar um pokédex.       |
+| Objetivo                                      | Esse caso de teste tem por objetivo testar se é o sistema permite criar um pokémon sem associá-lo à uma pokédex previamente cadastrada.            | 
+| Requisito                                     |UC01                                            |
+| Foco de Qualidade                             | Funcionalidade                                 |
+| Nível                                         | Teste Funcional                                |
+| Técnica                                       | Caixa Preta - Teste Automatizado               |
+| Ambiente                                      | Ambiente de Testes                             |
+| Papéis Responsáveis                           | Testador                                       |
+| Pré-Condições                                 | Ao menos uma pokédex deve estar cadastrada.    |
+| Pós-Condições                                 | <p>Sistema não cadastrada um novo pokémon.</p>
+<p>Sistema apresenta mensagem de erro, informando que o campo pokédex não deve ser deixado sem preenchimento.</p>                                                                               |
+| Status                                        | Não Realizado                                  |
+| Descrição do Defeito ou Falha                 |                                                |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                            |
+
+
+| ID                                            | CT005UC01                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | UC01 - F2 - Mostrar Pokemon              |
+| Objetivo                                      | Este teste tem como objetivo testar se os itens cadastrados são os mesmos que estão sendo  mostrados na tela do perfil do pokemon                | 
+| Requisito                                     |UC01 Manter Pokémon - F2 - Mostrar Pokémon      |
+| Foco de Qualidade                             | Funcionalidade                                 |
+| Nível                                         | Teste Funcional                                |
+| Técnica                                       | Caixa Preta - Teste Automatizado               |
+| Ambiente                                      | Ambiente de Testes                             |
+| Papéis Responsáveis                           | Testador                                       |
+| Pré-Condições                                 | <p>Ao menos uma pokédex deve estar cadastrada;</p>
+<p>Ao menos um pokémon deve estar cadastrado na pokédex previamente;</p>                         |
+| Pós-Condições                                 | As informações de um pokémon cadastrado foram corretamente salvas na pokédex.                                                                  |
+| Status                                        | Não Realizado                                  |
+| Descrição do Defeito ou Falha                 |                                                |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                            |
+
