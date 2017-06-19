@@ -168,4 +168,23 @@ Sobre os casos de teste, elaboraremos os casos não somente para demonstrar  que
 
 ### 4.6 Roteiro dos testes
 
+ 
+| ID                                            | CT001UC01                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | Criar Pokémon com todos os campos preenchidos. |
+| Objetivo                                      | Esse caso de teste tem por objetivo testar se o software cria um Pokémon Rainbow.                                                                         | 
+| Requisito                                     UC01.                                                                                            |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                            |
+| Nível                                         | Teste Funcional                                                                                                   |
+| Técnica                                       | Caixa Preta - Teste Automatizado                                                                                           |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                        |
+| Papéis Responsáveis                           | Testador                                                                                                                                                  |
+| Pré-Condições                                 | Ao menos uma pokédex deve estar cadastrada.                                                                                                    |
+| Procedimento                                  | O analista cria o caso de teste na ferramenta e configura para que todas as funcionalidades especificados no UC01 seja executada nas seguintes condições: |
+|                                               | Sistema Operacional : Windows                                                                                                                             |
+| Resultado Esperado                            | Todas as funcionalidades do UC01 devem ser executados com Sucesso                                                                                         |
+| Status                                        |                                                                                                                                                           |
+| Descrição do Defeito ou Falha                 |                                                                                                                                                           |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                       |
+
 
