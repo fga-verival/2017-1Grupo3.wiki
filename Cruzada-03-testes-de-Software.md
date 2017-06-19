@@ -136,8 +136,8 @@ O jogador deve inserir valores válidos em campos de cadastro ou edição de Pok
 
 ## 3. Regras de Negócio
 
-| Fluxo      | nome do Campo | tipo de Dado | Regras do Campo|| Obrigatorio  |
-|------------|---------------|--------------|----------------|---------------|
+| Fluxo      | nome do Campo | tipo de Dado | Regras do Campo| Obrigatorio  |
+|------------|---------------|--------------|----------------|--------------|
 | [FE1][FE2] | Nome    | IAlfanuméricos | O campo deve aceitar qualquer tipo de caractere menos a declaração de somente caracteres em branco.| X |
 | [FE1] | Pokédex |  Menu Dropdown| O campo deve mostrar no menu todos os cadastros realizados no Módulo Pokédex.| X |
 ## 4.  Estratégia de Teste
